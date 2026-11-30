@@ -1,0 +1,7 @@
+PyMuPDF
+pytesseract
+Pillow
+pandas
+XlsxWriter
+tqdm
+jupyter
